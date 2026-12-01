@@ -2,7 +2,7 @@
 
 Explore New Year's Eve prop firm deals and discount codes from 21 proprietary trading firms, with 35 historical promotions tracked across multiple seasons. Compare campaign-specific discounts, promotional codes, and other offers, while checking each firm's standing discount code separately. Every listing includes its recorded discount, publication date, expiration information, and a link to the original deal.
 
-As of November 2026, the biggest verified New Year's Eve discount codes in the 2026 season are 60% OFF with code PFD at Blue Guardian Futures, 50% OFF with code PFD at Earn2Trade, and 26% OFF with code PFD at FundingTraders.
+As of December 2026, the biggest verified New Year's Eve discount codes in the 2026 season are 60% OFF with code PFD at Blue Guardian Futures, 50% OFF with code PFD at Earn2Trade, and 26% OFF with code PFD at FundingTraders.
 
 ## Prop Firms with the Highest New Year's Eve Discounts 2026
 
