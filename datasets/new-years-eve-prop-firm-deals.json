@@ -283,7 +283,7 @@
     "deal_id": 12089,
     "prop_firm": "Phoenix Trader Funding",
     "prop_firm_slug": "phoenix-trader-funding",
-    "title": "50% Off New Year Thor Subscriptions",
+    "title": "50% Off New Year Thor Subscriptions (code PFD)",
     "event": "New Year's Eve",
     "offer_type": "coupon",
     "scope": [
@@ -291,7 +291,7 @@
     ],
     "discount_value": "50%",
     "standing_code": "PFD",
-    "standing_discount": "30%",
+    "standing_discount": "40%",
     "date_published": "2026-01-01",
     "date_exp": "Ended",
     "post_url": "https://propfirmdiscount.com/deals/phoenix-trader-funding/phoenix-trader-funding-50-off-new-year-thor/",
