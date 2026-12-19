@@ -1,5 +1,25 @@
 [
   {
+    "deal_id": 13926,
+    "prop_firm": "Dominion Funding",
+    "prop_firm_slug": "dominion-funding",
+    "title": "25% Off Accounts Plus Free Second Account",
+    "event": "New Year's Eve",
+    "offer_type": "coupon",
+    "scope": [
+      "Every Account, 1-Step Lite, 2-Step Standard, Instant"
+    ],
+    "discount_value": "25%",
+    "standing_code": "PFD5PC",
+    "standing_discount": "5%",
+    "date_published": "2026-12-19",
+    "date_exp": "Limited time",
+    "post_url": "https://propfirmdiscount.com/deals/dominion-funding/dominion-funding-25-off-free-second-account/",
+    "firm_page_url": "https://propfirmdiscount.com/prop-firm/dominion-funding/",
+    "last_verified": "2026-12-19",
+    "activation_link": "https://propfirmdiscount.com/go/dominionfunding"
+  },
+  {
     "deal_id": 10743,
     "prop_firm": "FundingTraders",
     "prop_firm_slug": "fundingtraders",
@@ -451,7 +471,7 @@
     ],
     "discount_value": "80%",
     "standing_code": "PFD",
-    "standing_discount": "25%",
+    "standing_discount": "45%",
     "date_published": "2025-12-29",
     "date_exp": "Ended",
     "post_url": "https://propfirmdiscount.com/deals/blue-guardian/blue-guardian-new-year-sale-80-percent-off/",

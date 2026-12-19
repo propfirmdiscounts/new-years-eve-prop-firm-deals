@@ -1,6 +1,6 @@
 # New Year's Eve Prop Firm Deals & Discount Codes (2026)
 
-Explore New Year's Eve prop firm deals and discount codes from 20 proprietary trading firms, with 34 historical promotions tracked across multiple seasons. Compare campaign-specific discounts, promotional codes, and other offers, while checking each firm's standing discount code separately. Every listing includes its recorded discount, publication date, expiration information, and a link to the original deal.
+Explore New Year's Eve prop firm deals and discount codes from 21 proprietary trading firms, with 35 historical promotions tracked across multiple seasons. Compare campaign-specific discounts, promotional codes, and other offers, while checking each firm's standing discount code separately. Every listing includes its recorded discount, publication date, expiration information, and a link to the original deal.
 
 As of December 2026, the biggest verified New Year's Eve discount codes in the 2026 season are 60% OFF with code PFD at Blue Guardian Futures, 50% OFF with code PFD at Earn2Trade, 50% OFF with code PFD at Phoenix Trader Funding, and 26% OFF with code PFD at FundingTraders.
 
@@ -19,16 +19,16 @@ As of December 2026, the biggest verified New Year's Eve discount codes in the 2
 | 9 | Equity Edge | PFD | 20% | New Year Offer: 50% OFF Challenges + Free Instant Account | [View Deal](https://propfirmdiscount.com/deals/equity-edge/equity-edge-new-year-offer-50-off-challenges-free-instant-account/) | Ended | [Equity Edge Page](https://propfirmdiscount.com/prop-firm/equity-edge/) |
 | 10 | Instant Funding | PFD | 20% | Year of the Trader Offer: 35% Off + Free 90% Split Add-on | [View Deal](https://propfirmdiscount.com/deals/instant-funding/instant-funding-year-of-the-trader-35-off/) | Ended | [Instant Funding Page](https://propfirmdiscount.com/prop-firm/instant-funding/) |
 
-The latest recorded New Year's Eve-tagged promotion is FundingTraders offering New Year Offer: 26% Off + 100% Split & BOGO (code PFD), published on January 21, 2026. The offer has since ended.
+The latest recorded New Year's Eve-tagged promotion is Dominion Funding offering 25% Off Accounts Plus Free Second Account, published on December 19, 2026. Offer ends: Limited time.
 
 - Event: New Year's Eve
-- New Year's Eve deals in this dataset: 34
-- Firms represented: 20
-- Deals published in 2026: 16
-- Firms with a code in the 2026 season: 15
-- Newest deal: 2026-01-21
+- New Year's Eve deals in this dataset: 35
+- Firms represented: 21
+- Deals published in 2026: 17
+- Firms with a code in the 2026 season: 16
+- Newest deal: 2026-12-19
 - GitHub repository: [New Year's Eve Deals Repository](https://github.com/propfirmdiscounts/new-years-eve-prop-firm-deals)
-- All New Year's Eve-tagged deals on the main site: 75 (34 of them from firms with a verified code, listed below)
+- All New Year's Eve-tagged deals on the main site: 76 (35 of them from firms with a verified code, listed below)
 - Event page: [New Year's Eve Deals on PropFirmDiscount](https://propfirmdiscount.com/tag/new-years-eve/)
 - Full dataset: [All Prop Firm Discount Codes Dataset](https://github.com/propfirmdiscounts/prop-firm-discount-codes)
 - Deal dataset: [Prop Firm Events API Record](https://propfirmdiscount.com/api/prop-firm-events/)
@@ -39,26 +39,27 @@ This repository includes New Year's Eve-tagged deals from firms with a verified 
 
 **What is the newest New Year's Eve prop firm deal?**
 
-**New Year Offer: 26% Off + 100% Split & BOGO (code PFD)** from FundingTraders — published 2026-01-21. Offer: 26% off. Offer has ended.
+**25% Off Accounts Plus Free Second Account** from Dominion Funding — published 2026-12-19. Offer: 25% off. Offer ends: Limited time.
 
 **Do these firms have discount codes?**
 
-Yes. Every one of the 20 firms listed here carries a verified discount code that works any time, with no start date and no end date. The biggest is 50% off with code PFD at Earn2Trade. The code is separate from the New Year's Eve offer itself: the offer belongs to the campaign, the code works whatever the season.
+Yes. Every one of the 21 firms listed here carries a verified discount code that works any time, with no start date and no end date. The biggest is 50% off with code PFD at Earn2Trade. The code is separate from the New Year's Eve offer itself: the offer belongs to the campaign, the code works whatever the season.
 
 **How much is off?**
 
-The newest deal is 26% off. Standing discount codes among these firms run 50% off, and every deal in the history below states its own figure.
+The newest deal is 25% off. Standing discount codes among these firms run 50% off, and every deal in the history below states its own figure.
 
 ---
 
 ## New Year's Eve Prop Firm Deal History
 
-Total deals tracked: **34**
+Total deals tracked: **35**
 
-### 2026 New Year's Eve Deals (16 deals)
+### 2026 New Year's Eve Deals (17 deals)
 
 | Deal Date | Firm | Title | Discount | Expires | Event | Deal Link |
 |---|---|---|---|---|---|---|
+| 2026-12-19 | Dominion Funding | Dominion Funding: 25% Off Accounts Plus Free Second Account | 25% off | Limited time | New Year's Eve | [View Deal](https://propfirmdiscount.com/deals/dominion-funding/dominion-funding-25-off-free-second-account/) |
 | 2026-01-21 | FundingTraders | FundingTraders: New Year Offer: 26% Off + 100% Split & BOGO (code PFD) | 26% off | Ended | New Year's Eve | [View Deal](https://propfirmdiscount.com/deals/fundingtraders/fundingtraders-new-year-offer-26-off/) |
 | 2026-01-13 | thePropTrade | thePropTrade: New Year Offer: 26% OFF Classic Accounts + 100% Profit Split | 26% off | Ended | New Year's Eve | [View Deal](https://propfirmdiscount.com/deals/the-prop-trade/theproptrade-new-year-promotion-classic-accounts-profit-split/) |
 | 2026-01-13 | FXIFY | FXIFY: 2026 Offer: 20% Off All Trading Challenges | 20% off | Ended | New Year's Eve | [View Deal](https://propfirmdiscount.com/deals/fxify/fxify-2026-discount/) |
