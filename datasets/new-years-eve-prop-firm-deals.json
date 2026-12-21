@@ -1,5 +1,45 @@
 [
   {
+    "deal_id": 13989,
+    "prop_firm": "Goat Funded Trader",
+    "prop_firm_slug": "goat-funded-trader",
+    "title": "New Year Evaluations 50% Off (code CSV)",
+    "event": "New Year's Eve",
+    "offer_type": "coupon",
+    "scope": [
+      "1-Step Accounts, 2-Step Accounts, New Year, Fixed-Price Plans Excluded"
+    ],
+    "discount_value": "50%",
+    "standing_code": "CSV",
+    "standing_discount": "55%",
+    "date_published": "2026-12-21",
+    "date_exp": "Limited time",
+    "post_url": "https://propfirmdiscount.com/deals/goat-funded-trader/goat-funded-trader-new-year-50-off-evaluations/",
+    "firm_page_url": "https://propfirmdiscount.com/prop-firm/goat-funded-trader/",
+    "last_verified": "2026-12-21",
+    "activation_link": "https://propfirmdiscount.com/go/goatfunded"
+  },
+  {
+    "deal_id": 13987,
+    "prop_firm": "Goat Funded Trader",
+    "prop_firm_slug": "goat-funded-trader",
+    "title": "New Year Instant Accounts 55% Off (code CSV)",
+    "event": "New Year's Eve",
+    "offer_type": "coupon",
+    "scope": [
+      "Instant Accounts, New Year, Fixed-Price Accounts Excluded"
+    ],
+    "discount_value": "55%",
+    "standing_code": "CSV",
+    "standing_discount": "55%",
+    "date_published": "2026-12-21",
+    "date_exp": "Limited time",
+    "post_url": "https://propfirmdiscount.com/deals/goat-funded-trader/goat-funded-trader-new-year-55-off-instant-accounts/",
+    "firm_page_url": "https://propfirmdiscount.com/prop-firm/goat-funded-trader/",
+    "last_verified": "2026-12-21",
+    "activation_link": "https://propfirmdiscount.com/go/goatfunded"
+  },
+  {
     "deal_id": 13926,
     "prop_firm": "Dominion Funding",
     "prop_firm_slug": "dominion-funding",
@@ -471,7 +511,7 @@
     ],
     "discount_value": "80%",
     "standing_code": "PFD",
-    "standing_discount": "25%",
+    "standing_discount": "50%",
     "date_published": "2025-12-29",
     "date_exp": "Ended",
     "post_url": "https://propfirmdiscount.com/deals/blue-guardian/blue-guardian-new-year-sale-80-percent-off/",
