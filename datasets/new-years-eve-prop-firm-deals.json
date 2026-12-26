@@ -1,5 +1,25 @@
 [
   {
+    "deal_id": 14248,
+    "prop_firm": "TX3 Funding",
+    "prop_firm_slug": "tx3-funding",
+    "title": "Hello 2027, 27% Off Every Account",
+    "event": "New Year's Eve",
+    "offer_type": "coupon",
+    "scope": [
+      "Every Account"
+    ],
+    "discount_value": "27%",
+    "standing_code": "PFD1",
+    "standing_discount": "25%",
+    "date_published": "2026-12-26",
+    "date_exp": "2027-01-01",
+    "post_url": "https://propfirmdiscount.com/deals/tx3-funding/tx3-funding-hello-2027-27-off-every-account/",
+    "firm_page_url": "https://propfirmdiscount.com/prop-firm/tx3-funding/",
+    "last_verified": "2026-12-26",
+    "activation_link": "https://propfirmdiscount.com/go/tx3funding"
+  },
+  {
     "deal_id": 13989,
     "prop_firm": "Goat Funded Trader",
     "prop_firm_slug": "goat-funded-trader",
