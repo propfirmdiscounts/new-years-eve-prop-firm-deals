@@ -28,7 +28,7 @@ The latest recorded New Year's Eve-tagged promotion is TX3 Funding offering Hell
 - Firms with a code in the 2026 season: 17
 - Newest deal: 2026-12-26
 - GitHub repository: [New Year's Eve Deals Repository](https://github.com/propfirmdiscounts/new-years-eve-prop-firm-deals)
-- All New Year's Eve-tagged deals on the main site: 79 (38 of them from firms with a verified code, listed below)
+- All New Year's Eve-tagged deals on the main site: 80 (38 of them from firms with a verified code, listed below)
 - Event page: [New Year's Eve Deals on PropFirmDiscount](https://propfirmdiscount.com/tag/new-years-eve/)
 - Full dataset: [All Prop Firm Discount Codes Dataset](https://github.com/propfirmdiscounts/prop-firm-discount-codes)
 - Deal dataset: [Prop Firm Events API Record](https://propfirmdiscount.com/api/prop-firm-events/)
@@ -62,7 +62,7 @@ Total deals tracked: **38**
 | 2026-12-26 | TX3 Funding | TX3 Funding: Hello 2027, 27% Off Every Account | 27% off | 2027-01-01 | New Year's Eve | [View Deal](https://propfirmdiscount.com/deals/tx3-funding/tx3-funding-hello-2027-27-off-every-account/) |
 | 2026-12-21 | Goat Funded Trader | Goat Funded Trader: New Year Evaluations 50% Off (code CSV) | 50% off | Limited time | New Year's Eve | [View Deal](https://propfirmdiscount.com/deals/goat-funded-trader/goat-funded-trader-new-year-50-off-evaluations/) |
 | 2026-12-21 | Goat Funded Trader | Goat Funded Trader: New Year Instant Accounts 55% Off (code CSV) | 55% off | Limited time | New Year's Eve | [View Deal](https://propfirmdiscount.com/deals/goat-funded-trader/goat-funded-trader-new-year-55-off-instant-accounts/) |
-| 2026-12-19 | Dominion Funding | Dominion Funding: 25% Off Accounts Plus Free Second Account | 25% off | Limited time | New Year's Eve | [View Deal](https://propfirmdiscount.com/deals/dominion-funding/dominion-funding-25-off-free-second-account/) |
+| 2026-12-19 | Dominion Funding | Dominion Funding: 25% Off Accounts Plus Free Second Account | 25% off | Ended | New Year's Eve | [View Deal](https://propfirmdiscount.com/deals/dominion-funding/dominion-funding-25-off-free-second-account/) |
 | 2026-01-21 | FundingTraders | FundingTraders: New Year Offer: 26% Off + 100% Split & BOGO (code PFD) | 26% off | Ended | New Year's Eve | [View Deal](https://propfirmdiscount.com/deals/fundingtraders/fundingtraders-new-year-offer-26-off/) |
 | 2026-01-13 | thePropTrade | thePropTrade: New Year Offer: 26% OFF Classic Accounts + 100% Profit Split | 26% off | Ended | New Year's Eve | [View Deal](https://propfirmdiscount.com/deals/the-prop-trade/theproptrade-new-year-promotion-classic-accounts-profit-split/) |
 | 2026-01-13 | FXIFY | FXIFY: 2026 Offer: 20% Off All Trading Challenges | 20% off | Ended | New Year's Eve | [View Deal](https://propfirmdiscount.com/deals/fxify/fxify-2026-discount/) |
