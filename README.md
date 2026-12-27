@@ -1,6 +1,6 @@
 # New Year's Eve Prop Firm Deals & Discount Codes (2026)
 
-Explore New Year's Eve prop firm deals and discount codes from 21 proprietary trading firms, with 38 historical promotions tracked across multiple seasons. Compare campaign-specific discounts, promotional codes, and other offers, while checking each firm's standing discount code separately. Every listing includes its recorded discount, publication date, expiration information, and a link to the original deal.
+Explore New Year's Eve prop firm deals and discount codes from 21 proprietary trading firms, with 39 historical promotions tracked across multiple seasons. Compare campaign-specific discounts, promotional codes, and other offers, while checking each firm's standing discount code separately. Every listing includes its recorded discount, publication date, expiration information, and a link to the original deal.
 
 As of December 2026, the biggest verified New Year's Eve discount codes in the 2026 season are 60% OFF with code PFD at Blue Guardian Futures, 50% OFF with code PFD at Earn2Trade, 50% OFF with code CSV at Goat Funded Trader, 50% OFF with code PFD at Phoenix Trader Funding, and 26% OFF with code PFD at FundingTraders.
 
@@ -13,22 +13,22 @@ As of December 2026, the biggest verified New Year's Eve discount codes in the 2
 | 3 | Earn2Trade | PFD | 50% | 2026 New Year Deal: 50% Off Select Evaluations (code PFD) | [View Deal](https://propfirmdiscount.com/deals/earn2trade/earn2trade-new-year-2026-promotion/) | Ended | [Earn2Trade Page](https://propfirmdiscount.com/prop-firm/earn2trade/) |
 | 4 | QT Funded | PFDDEAL | 50% | New Year Offer: Free Matching Instant Account on All Models | [View Deal](https://propfirmdiscount.com/deals/qt-funded/qt-funded-new-year-instant-bogo/) | Ended | [QT Funded Page](https://propfirmdiscount.com/prop-firm/qt-funded/) |
 | 5 | Blue Guardian Futures | PFD | 60% | New Year Offer: 60% OFF All Evaluation Accounts (code PFD) | [View Deal](https://propfirmdiscount.com/deals/blue-guardian-futures/blue-guardian-futures-new-year-60-off/) | Ended | [Blue Guardian Futures Page](https://propfirmdiscount.com/prop-firm/blue-guardian-futures/) |
-| 6 | AquaFunded | PFD | 35% | New Year Offer: 50% Off Instants, 45% Off Challenges + BOGO | [View Deal](https://propfirmdiscount.com/deals/aquafunded/aquafunded-new-year-offer-50-off-instants-45-off-challenges/) | Ended | [AquaFunded Page](https://propfirmdiscount.com/prop-firm/aquafunded/) |
+| 6 | AquaFunded | PFD | 35% | New Year Sale Takes 35% Off Every Account Type | [View Deal](https://propfirmdiscount.com/deals/aquafunded/aquafunded-new-year-35-off-every-account/) | Limited time | [AquaFunded Page](https://propfirmdiscount.com/prop-firm/aquafunded/) |
 | 7 | Phoenix Trader Funding | PFD | 50% | 50% Off New Year Thor Subscriptions (code PFD) | [View Deal](https://propfirmdiscount.com/deals/phoenix-trader-funding/phoenix-trader-funding-50-off-new-year-thor/) | Ended | [Phoenix Trader Funding Page](https://propfirmdiscount.com/prop-firm/phoenix-trader-funding/) |
 | 8 | Super Funded | CHUN | 30% | New Year Offer: 30% OFF All Challenges Entry Cost | [View Deal](https://propfirmdiscount.com/deals/super-funded/super-funded-new-year-30-off/) | Ended | [Super Funded Page](https://propfirmdiscount.com/prop-firm/super-funded/) |
 | 9 | TX3 Funding | PFD1 | 25% | Hello 2027, 27% Off Every Account | [View Deal](https://propfirmdiscount.com/deals/tx3-funding/tx3-funding-hello-2027-27-off-every-account/) | 2027-01-01 | [TX3 Funding Page](https://propfirmdiscount.com/prop-firm/tx3-funding/) |
 | 10 | Equity Edge | PFD | 20% | New Year Offer: 50% OFF Challenges + Free Instant Account | [View Deal](https://propfirmdiscount.com/deals/equity-edge/equity-edge-new-year-offer-50-off-challenges-free-instant-account/) | Ended | [Equity Edge Page](https://propfirmdiscount.com/prop-firm/equity-edge/) |
 
-The latest recorded New Year's Eve-tagged promotion is TX3 Funding offering Hello 2027, 27% Off Every Account, published on December 26, 2026. Offer ends: 2027-01-01.
+The latest recorded New Year's Eve-tagged promotion is AquaFunded offering New Year Sale Takes 35% Off Every Account Type, published on December 27, 2026. Offer ends: Limited time.
 
 - Event: New Year's Eve
-- New Year's Eve deals in this dataset: 38
+- New Year's Eve deals in this dataset: 39
 - Firms represented: 21
-- Deals published in 2026: 20
+- Deals published in 2026: 21
 - Firms with a code in the 2026 season: 17
-- Newest deal: 2026-12-26
+- Newest deal: 2026-12-27
 - GitHub repository: [New Year's Eve Deals Repository](https://github.com/propfirmdiscounts/new-years-eve-prop-firm-deals)
-- All New Year's Eve-tagged deals on the main site: 80 (38 of them from firms with a verified code, listed below)
+- All New Year's Eve-tagged deals on the main site: 83 (39 of them from firms with a verified code, listed below)
 - Event page: [New Year's Eve Deals on PropFirmDiscount](https://propfirmdiscount.com/tag/new-years-eve/)
 - Full dataset: [All Prop Firm Discount Codes Dataset](https://github.com/propfirmdiscounts/prop-firm-discount-codes)
 - Deal dataset: [Prop Firm Events API Record](https://propfirmdiscount.com/api/prop-firm-events/)
@@ -39,7 +39,7 @@ This repository includes New Year's Eve-tagged deals from firms with a verified 
 
 **What is the newest New Year's Eve prop firm deal?**
 
-**Hello 2027, 27% Off Every Account** from TX3 Funding — published 2026-12-26. Offer: 27% off. Offer ends: 2027-01-01.
+**New Year Sale Takes 35% Off Every Account Type** from AquaFunded — published 2026-12-27. Offer: 35% off. Offer ends: Limited time.
 
 **Do these firms have discount codes?**
 
@@ -47,18 +47,19 @@ Yes. Every one of the 21 firms listed here carries a verified discount code that
 
 **How much is off?**
 
-The newest deal is 27% off. Standing discount codes among these firms run 75% off, and every deal in the history below states its own figure.
+The newest deal is 35% off. Standing discount codes among these firms run 75% off, and every deal in the history below states its own figure.
 
 ---
 
 ## New Year's Eve Prop Firm Deal History
 
-Total deals tracked: **38**
+Total deals tracked: **39**
 
-### 2026 New Year's Eve Deals (20 deals)
+### 2026 New Year's Eve Deals (21 deals)
 
 | Deal Date | Firm | Title | Discount | Expires | Event | Deal Link |
 |---|---|---|---|---|---|---|
+| 2026-12-27 | AquaFunded | AquaFunded: New Year Sale Takes 35% Off Every Account Type | 35% off | Limited time | New Year's Eve | [View Deal](https://propfirmdiscount.com/deals/aquafunded/aquafunded-new-year-35-off-every-account/) |
 | 2026-12-26 | TX3 Funding | TX3 Funding: Hello 2027, 27% Off Every Account | 27% off | 2027-01-01 | New Year's Eve | [View Deal](https://propfirmdiscount.com/deals/tx3-funding/tx3-funding-hello-2027-27-off-every-account/) |
 | 2026-12-21 | Goat Funded Trader | Goat Funded Trader: New Year Evaluations 50% Off (code CSV) | 50% off | Limited time | New Year's Eve | [View Deal](https://propfirmdiscount.com/deals/goat-funded-trader/goat-funded-trader-new-year-50-off-evaluations/) |
 | 2026-12-21 | Goat Funded Trader | Goat Funded Trader: New Year Instant Accounts 55% Off (code CSV) | 55% off | Limited time | New Year's Eve | [View Deal](https://propfirmdiscount.com/deals/goat-funded-trader/goat-funded-trader-new-year-55-off-instant-accounts/) |
