@@ -4,7 +4,7 @@ New Year's Eve prop firm deals and the discount codes of the firms that ran them
 
 ## Dataset
 
-42 deals from 22 prop firms, newest 2026-12-28.
+44 deals from 22 prop firms, newest 2026-12-29.
 Each row states the deal, its dates, the firm's discount code, and where to redeem it.
 
 ## Links

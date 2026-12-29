@@ -1,14 +1,14 @@
 # New Year's Eve Prop Firm Deals & Discount Codes (2026)
 
-Explore New Year's Eve prop firm deals and discount codes from 22 proprietary trading firms, with 42 historical promotions tracked across multiple seasons. Compare campaign-specific discounts, promotional codes, and other offers, while checking each firm's standing discount code separately. Every listing includes its recorded discount, publication date, expiration information, and a link to the original deal.
+Explore New Year's Eve prop firm deals and discount codes from 22 proprietary trading firms, with 44 historical promotions tracked across multiple seasons. Compare campaign-specific discounts, promotional codes, and other offers, while checking each firm's standing discount code separately. Every listing includes its recorded discount, publication date, expiration information, and a link to the original deal.
 
-As of December 2026, the biggest verified New Year's Eve discount codes in the 2026 season are 60% OFF with code PFD at Blue Guardian Futures, 60% OFF with code PFD at Earn2Trade, 50% OFF with code CSV at Goat Funded Trader, 50% OFF with code PFD at Phoenix Trader Funding, and 26% OFF with code PFD at FundingTraders.
+As of December 2026, the biggest verified New Year's Eve discount codes in the 2026 season are 70% OFF with code PFD at FundingTraders, 60% OFF with code PFD at Blue Guardian Futures, 60% OFF with code PFD at Earn2Trade, 50% OFF with code CSV at Goat Funded Trader, and 50% OFF with code PFD at Phoenix Trader Funding.
 
 ## Prop Firms with the Highest New Year's Eve Discounts 2026
 
 | # | Prop firm | Exclusive code | Code discount (Standing) | Latest New Year's Eve deal | Deal link | Expires | Firm page |
 |---|---|---|---|---|---|---|---|
-| 1 | FundingTraders | PFD | 26% | New Year Offer: 26% Off + 100% Split & BOGO (code PFD) | [View Deal](https://propfirmdiscount.com/deals/fundingtraders/fundingtraders-new-year-offer-26-off/) | Ended | [FundingTraders Page](https://propfirmdiscount.com/prop-firm/fundingtraders/) |
+| 1 | FundingTraders | PFD | 70% | 70% Off Every Account Before 2027 (code PFD) | [View Deal](https://propfirmdiscount.com/deals/fundingtraders/fundingtraders-new-year-2027-70-off-all-accounts/) | Limited time | [FundingTraders Page](https://propfirmdiscount.com/prop-firm/fundingtraders/) |
 | 2 | Earn2Trade | PFD | 60% | End-of-Year Sale, Up to 60% Off (code PFD) | [View Deal](https://propfirmdiscount.com/deals/earn2trade/earn2trade-end-of-year-sale-up-to-60-off/) | 2027-01-01 | [Earn2Trade Page](https://propfirmdiscount.com/prop-firm/earn2trade/) |
 | 3 | Atlas Funded | PFD | 50% | New Year, 45% Off Evaluations | [View Deal](https://propfirmdiscount.com/deals/atlas-funded/atlas-funded-new-year-45-off-evaluations/) | Limited time | [Atlas Funded Page](https://propfirmdiscount.com/prop-firm/atlas-funded/) |
 | 4 | QT Funded | PFDDEAL | 50% | New Year Offer: Free Matching Instant Account on All Models | [View Deal](https://propfirmdiscount.com/deals/qt-funded/qt-funded-new-year-instant-bogo/) | Ended | [QT Funded Page](https://propfirmdiscount.com/prop-firm/qt-funded/) |
@@ -19,16 +19,16 @@ As of December 2026, the biggest verified New Year's Eve discount codes in the 2
 | 9 | Super Funded | CHUN | 30% | New Year Offer: 30% OFF All Challenges Entry Cost | [View Deal](https://propfirmdiscount.com/deals/super-funded/super-funded-new-year-30-off/) | Ended | [Super Funded Page](https://propfirmdiscount.com/prop-firm/super-funded/) |
 | 10 | TX3 Funding | PFD1 | 25% | Hello 2027, 27% Off Every Account | [View Deal](https://propfirmdiscount.com/deals/tx3-funding/tx3-funding-hello-2027-27-off-every-account/) | 2027-01-01 | [TX3 Funding Page](https://propfirmdiscount.com/prop-firm/tx3-funding/) |
 
-The latest recorded New Year's Eve-tagged promotion is Atlas Funded offering New Year, 45% Off Evaluations, published on December 28, 2026. Offer ends: Limited time.
+The latest recorded New Year's Eve-tagged promotion is The5ers offering New Year 2027: 20% Off Every Program Route, published on December 29, 2026. Offer ends: 2027-01-06 18:59.
 
 - Event: New Year's Eve
-- New Year's Eve deals in this dataset: 42
+- New Year's Eve deals in this dataset: 44
 - Firms represented: 22
-- Deals published in 2026: 24
-- Firms with a code in the 2026 season: 18
-- Newest deal: 2026-12-28
+- Deals published in 2026: 26
+- Firms with a code in the 2026 season: 19
+- Newest deal: 2026-12-29
 - GitHub repository: [New Year's Eve Deals Repository](https://github.com/propfirmdiscounts/new-years-eve-prop-firm-deals)
-- All New Year's Eve-tagged deals on the main site: 96 (42 of them from firms with a verified code, listed below)
+- All New Year's Eve-tagged deals on the main site: 100 (44 of them from firms with a verified code, listed below)
 - Event page: [New Year's Eve Deals on PropFirmDiscount](https://propfirmdiscount.com/tag/new-years-eve/)
 - Full dataset: [All Prop Firm Discount Codes Dataset](https://github.com/propfirmdiscounts/prop-firm-discount-codes)
 - Deal dataset: [Prop Firm Events API Record](https://propfirmdiscount.com/api/prop-firm-events/)
@@ -39,7 +39,7 @@ This repository includes New Year's Eve-tagged deals from firms with a verified 
 
 **What is the newest New Year's Eve prop firm deal?**
 
-**New Year, 45% Off Evaluations** from Atlas Funded — published 2026-12-28. Offer: 45% off. Offer ends: Limited time.
+**New Year 2027: 20% Off Every Program Route** from The5ers — published 2026-12-29. Offer: 20% off. Offer ends: 2027-01-06 18:59.
 
 **Do these firms have discount codes?**
 
@@ -47,18 +47,20 @@ Yes. Every one of the 22 firms listed here carries a verified discount code that
 
 **How much is off?**
 
-The newest deal is 45% off. Standing discount codes among these firms run 75% off, and every deal in the history below states its own figure.
+The newest deal is 20% off. Standing discount codes among these firms run 75% off, and every deal in the history below states its own figure.
 
 ---
 
 ## New Year's Eve Prop Firm Deal History
 
-Total deals tracked: **42**
+Total deals tracked: **44**
 
-### 2026 New Year's Eve Deals (24 deals)
+### 2026 New Year's Eve Deals (26 deals)
 
 | Deal Date | Firm | Title | Discount | Expires | Event | Deal Link |
 |---|---|---|---|---|---|---|
+| 2026-12-29 | The5ers | The5ers: New Year 2027: 20% Off Every Program Route | 20% off | 2027-01-06 18:59 | New Year's Eve | [View Deal](https://propfirmdiscount.com/deals/the5ers/the5ers-new-year-all-programs-discount/) |
+| 2026-12-29 | FundingTraders | FundingTraders: 70% Off Every Account Before 2027 (code PFD) | 70% off | Limited time | New Year's Eve | [View Deal](https://propfirmdiscount.com/deals/fundingtraders/fundingtraders-new-year-2027-70-off-all-accounts/) |
 | 2026-12-28 | Atlas Funded | Atlas Funded: New Year, 45% Off Evaluations | 45% off | Limited time | New Year's Eve | [View Deal](https://propfirmdiscount.com/deals/atlas-funded/atlas-funded-new-year-45-off-evaluations/) |
 | 2026-12-28 | Earn2Trade | Earn2Trade: End-of-Year Sale, Up to 60% Off (code PFD) | 60% off | 2027-01-01 | New Year's Eve | [View Deal](https://propfirmdiscount.com/deals/earn2trade/earn2trade-end-of-year-sale-up-to-60-off/) |
 | 2026-12-28 | FXIFY | FXIFY: 27% Off All Programs With Free Add-Ons | 27% off | 2027-01-10 | New Year's Eve | [View Deal](https://propfirmdiscount.com/deals/fxify/fxify-27-off-all-programs-free-add-ons/) |
