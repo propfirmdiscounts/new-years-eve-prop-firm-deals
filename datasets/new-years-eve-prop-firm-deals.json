@@ -1,5 +1,45 @@
 [
   {
+    "deal_id": 14455,
+    "prop_firm": "Blue Guardian",
+    "prop_firm_slug": "blue-guardian",
+    "title": "New Year 2027: 40% Off All Accounts (code PFD)",
+    "event": "New Year's Eve",
+    "offer_type": "coupon",
+    "scope": [
+      "All Accounts, Cfd, Futures"
+    ],
+    "discount_value": "40%",
+    "standing_code": "PFD",
+    "standing_discount": "40%",
+    "date_published": "2026-12-30",
+    "date_exp": "Limited time",
+    "post_url": "https://propfirmdiscount.com/deals/blue-guardian/blue-guardian-new-year-2027-40-off-all-accounts/",
+    "firm_page_url": "https://propfirmdiscount.com/prop-firm/blue-guardian/",
+    "last_verified": "2026-12-30",
+    "activation_link": "https://propfirmdiscount.com/go/blueguardian"
+  },
+  {
+    "deal_id": 14451,
+    "prop_firm": "Crypto Fund Trader",
+    "prop_firm_slug": "crypto-fund-trader",
+    "title": "22% Off Evaluation Entry Before New Year 2027",
+    "event": "New Year's Eve",
+    "offer_type": "coupon",
+    "scope": [
+      "Year-End Promotion, Eligible Programmes And Account Sizes Not Stated"
+    ],
+    "discount_value": "22%",
+    "standing_code": "platinum5",
+    "standing_discount": "5%",
+    "date_published": "2026-12-30",
+    "date_exp": "2026-12-31 18:59",
+    "post_url": "https://propfirmdiscount.com/deals/crypto-fund-trader/crypto-fund-trader-22-off-new-year-2027/",
+    "firm_page_url": "https://propfirmdiscount.com/prop-firm/crypto-fund-trader/",
+    "last_verified": "2026-12-30",
+    "activation_link": "https://propfirmdiscount.com/go/cryptofundtrader"
+  },
+  {
     "deal_id": 14330,
     "prop_firm": "The5ers",
     "prop_firm_slug": "the5ers",
@@ -651,7 +691,7 @@
     ],
     "discount_value": "80%",
     "standing_code": "PFD",
-    "standing_discount": "25%",
+    "standing_discount": "40%",
     "date_published": "2025-12-29",
     "date_exp": "Ended",
     "post_url": "https://propfirmdiscount.com/deals/blue-guardian/blue-guardian-new-year-sale-80-percent-off/",
