@@ -28,7 +28,7 @@ The latest recorded New Year's Eve-tagged promotion is The5ers offering New Year
 - Firms with a code in the 2026 season: 19
 - Newest deal: 2026-12-29
 - GitHub repository: [New Year's Eve Deals Repository](https://github.com/propfirmdiscounts/new-years-eve-prop-firm-deals)
-- All New Year's Eve-tagged deals on the main site: 100 (44 of them from firms with a verified code, listed below)
+- All New Year's Eve-tagged deals on the main site: 104 (44 of them from firms with a verified code, listed below)
 - Event page: [New Year's Eve Deals on PropFirmDiscount](https://propfirmdiscount.com/tag/new-years-eve/)
 - Full dataset: [All Prop Firm Discount Codes Dataset](https://github.com/propfirmdiscounts/prop-firm-discount-codes)
 - Deal dataset: [Prop Firm Events API Record](https://propfirmdiscount.com/api/prop-firm-events/)
