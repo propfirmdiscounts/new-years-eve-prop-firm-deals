@@ -1,8 +1,8 @@
 # New Year's Eve Prop Firm Deals & Discount Codes (2026)
 
-Explore New Year's Eve prop firm deals and discount codes from 24 proprietary trading firms, with 47 historical promotions tracked across multiple seasons. Compare campaign-specific discounts, promotional codes, and other offers, while checking each firm's standing discount code separately. Every listing includes its recorded discount, publication date, expiration information, and a link to the original deal.
+Explore New Year's Eve prop firm deals and discount codes from 28 proprietary trading firms, with 52 historical promotions tracked across multiple seasons. Compare campaign-specific discounts, promotional codes, and other offers, while checking each firm's standing discount code separately. Every listing includes its recorded discount, publication date, expiration information, and a link to the original deal.
 
-As of December 2026, the biggest verified New Year's Eve discount codes in the 2026 season are 85% OFF with code PFD1 at IQ Capital, 70% OFF with code PFD at FundingTraders, 60% OFF with code PFD at Blue Guardian Futures, 60% OFF with code PFD at Earn2Trade, and 50% OFF with code CSV at Goat Funded Trader.
+As of December 2026, the biggest verified New Year's Eve discount codes in the 2026 season are 85% OFF with code PFD1 at IQ Capital, 70% OFF with code PFD at FundingTraders, 60% OFF with code PFD at Blue Guardian Futures, 60% OFF with code PFD at Earn2Trade, and 50% OFF with code PFD at Doji Perps.
 
 ## Prop Firms with the Highest New Year's Eve Discounts 2026
 
@@ -10,25 +10,25 @@ As of December 2026, the biggest verified New Year's Eve discount codes in the 2
 |---|---|---|---|---|---|---|---|
 | 1 | IQ Capital | PFD1 | 85% | IQ Capital 85% Off New Year 2027 (code PFD1) | [View Deal](https://propfirmdiscount.com/deals/iq-capital/iq-capital-85-off-year-end-flash-sale-new-year-2027/) | 2027-01-01 17:59 | [IQ Capital Page](https://propfirmdiscount.com/prop-firm/iq-capital/) |
 | 2 | FundingTraders | PFD | 70% | 70% Off Every Account Before 2027 (code PFD) | [View Deal](https://propfirmdiscount.com/deals/fundingtraders/fundingtraders-new-year-2027-70-off-all-accounts/) | Limited time | [FundingTraders Page](https://propfirmdiscount.com/prop-firm/fundingtraders/) |
-| 3 | Earn2Trade | PFD | 60% | End-of-Year Sale, Up to 60% Off (code PFD) | [View Deal](https://propfirmdiscount.com/deals/earn2trade/earn2trade-end-of-year-sale-up-to-60-off/) | 2027-01-01 | [Earn2Trade Page](https://propfirmdiscount.com/prop-firm/earn2trade/) |
-| 4 | Atlas Funded | PFD | 50% | New Year, 45% Off Evaluations | [View Deal](https://propfirmdiscount.com/deals/atlas-funded/atlas-funded-new-year-45-off-evaluations/) | Limited time | [Atlas Funded Page](https://propfirmdiscount.com/prop-firm/atlas-funded/) |
-| 5 | QT Funded | PFDDEAL | 50% | New Year Offer: Free Matching Instant Account on All Models | [View Deal](https://propfirmdiscount.com/deals/qt-funded/qt-funded-new-year-instant-bogo/) | Ended | [QT Funded Page](https://propfirmdiscount.com/prop-firm/qt-funded/) |
-| 6 | Blue Guardian | PFD | 40% | New Year 2027: 40% Off All Accounts (code PFD) | [View Deal](https://propfirmdiscount.com/deals/blue-guardian/blue-guardian-new-year-2027-40-off-all-accounts/) | Limited time | [Blue Guardian Page](https://propfirmdiscount.com/prop-firm/blue-guardian/) |
-| 7 | Blue Guardian Futures | PFD | 60% | New Year Offer: 60% OFF All Evaluation Accounts (code PFD) | [View Deal](https://propfirmdiscount.com/deals/blue-guardian-futures/blue-guardian-futures-new-year-60-off/) | Ended | [Blue Guardian Futures Page](https://propfirmdiscount.com/prop-firm/blue-guardian-futures/) |
-| 8 | AquaFunded | PFD | 35% | New Year Sale Takes 35% Off Every Account Type | [View Deal](https://propfirmdiscount.com/deals/aquafunded/aquafunded-new-year-35-off-every-account/) | Limited time | [AquaFunded Page](https://propfirmdiscount.com/prop-firm/aquafunded/) |
-| 9 | Goat Funded Trader | CSV | 50% | New Year Evaluations 50% Off (code CSV) | [View Deal](https://propfirmdiscount.com/deals/goat-funded-trader/goat-funded-trader-new-year-50-off-evaluations/) | Ended | [Goat Funded Trader Page](https://propfirmdiscount.com/prop-firm/goat-funded-trader/) |
-| 10 | Phoenix Trader Funding | PFD | 50% | 50% Off New Year Thor Subscriptions (code PFD) | [View Deal](https://propfirmdiscount.com/deals/phoenix-trader-funding/phoenix-trader-funding-50-off-new-year-thor/) | Ended | [Phoenix Trader Funding Page](https://propfirmdiscount.com/prop-firm/phoenix-trader-funding/) |
+| 3 | Doji Perps | PFD | 50% | 50% Off Every Challenge for New Year 2027 (code PFD) | [View Deal](https://propfirmdiscount.com/deals/doji-funding/doji-perps-50-off-every-challenge-new-year/) | 2027-01-09 18:00 | [Doji Perps Page](https://propfirmdiscount.com/prop-firm/doji-funding/) |
+| 4 | Earn2Trade | PFD | 60% | End-of-Year Sale, Up to 60% Off (code PFD) | [View Deal](https://propfirmdiscount.com/deals/earn2trade/earn2trade-end-of-year-sale-up-to-60-off/) | 2027-01-01 | [Earn2Trade Page](https://propfirmdiscount.com/prop-firm/earn2trade/) |
+| 5 | Atlas Funded | PFD | 50% | 45% Off Instant Zero Accounts for New Year 2027 | [View Deal](https://propfirmdiscount.com/deals/atlas-funded/atlas-funded-new-year-2027-45-off-instant-zero/) | 2027-01-03 | [Atlas Funded Page](https://propfirmdiscount.com/prop-firm/atlas-funded/) |
+| 6 | QT Funded | PFDDEAL | 50% | New Year Offer: Free Matching Instant Account on All Models | [View Deal](https://propfirmdiscount.com/deals/qt-funded/qt-funded-new-year-instant-bogo/) | Ended | [QT Funded Page](https://propfirmdiscount.com/prop-firm/qt-funded/) |
+| 7 | Blue Guardian | PFD | 40% | New Year 2027: 40% Off All Accounts (code PFD) | [View Deal](https://propfirmdiscount.com/deals/blue-guardian/blue-guardian-new-year-2027-40-off-all-accounts/) | Limited time | [Blue Guardian Page](https://propfirmdiscount.com/prop-firm/blue-guardian/) |
+| 8 | Blue Guardian Futures | PFD | 60% | New Year Offer: 60% OFF All Evaluation Accounts (code PFD) | [View Deal](https://propfirmdiscount.com/deals/blue-guardian-futures/blue-guardian-futures-new-year-60-off/) | Ended | [Blue Guardian Futures Page](https://propfirmdiscount.com/prop-firm/blue-guardian-futures/) |
+| 9 | AquaFunded | PFD | 35% | New Year Sale Takes 35% Off Every Account Type | [View Deal](https://propfirmdiscount.com/deals/aquafunded/aquafunded-new-year-35-off-every-account/) | Limited time | [AquaFunded Page](https://propfirmdiscount.com/prop-firm/aquafunded/) |
+| 10 | Goat Funded Trader | CSV | 50% | New Year Evaluations 50% Off (code CSV) | [View Deal](https://propfirmdiscount.com/deals/goat-funded-trader/goat-funded-trader-new-year-50-off-evaluations/) | Ended | [Goat Funded Trader Page](https://propfirmdiscount.com/prop-firm/goat-funded-trader/) |
 
-The latest recorded New Year's Eve-tagged promotion is IQ Capital offering IQ Capital 85% Off New Year 2027 (code PFD1), published on December 30, 2026. Offer ends: 2027-01-01 17:59.
+The latest recorded New Year's Eve-tagged promotion is Doji Perps offering 50% Off Every Challenge for New Year 2027 (code PFD), published on December 31, 2026. Offer ends: 2027-01-09 18:00.
 
 - Event: New Year's Eve
-- New Year's Eve deals in this dataset: 47
-- Firms represented: 24
-- Deals published in 2026: 29
-- Firms with a code in the 2026 season: 22
-- Newest deal: 2026-12-30
+- New Year's Eve deals in this dataset: 52
+- Firms represented: 28
+- Deals published in 2026: 34
+- Firms with a code in the 2026 season: 26
+- Newest deal: 2026-12-31
 - GitHub repository: [New Year's Eve Deals Repository](https://github.com/propfirmdiscounts/new-years-eve-prop-firm-deals)
-- All New Year's Eve-tagged deals on the main site: 112 (47 of them from firms with a verified code, listed below)
+- All New Year's Eve-tagged deals on the main site: 124 (52 of them from firms with a verified code, listed below)
 - Event page: [New Year's Eve Deals on PropFirmDiscount](https://propfirmdiscount.com/tag/new-years-eve/)
 - Full dataset: [All Prop Firm Discount Codes Dataset](https://github.com/propfirmdiscounts/prop-firm-discount-codes)
 - Deal dataset: [Prop Firm Events API Record](https://propfirmdiscount.com/api/prop-firm-events/)
@@ -39,26 +39,31 @@ This repository includes New Year's Eve-tagged deals from firms with a verified 
 
 **What is the newest New Year's Eve prop firm deal?**
 
-**IQ Capital 85% Off New Year 2027 (code PFD1)** from IQ Capital — published 2026-12-30. Offer: 85% off. Offer ends: 2027-01-01 17:59.
+**50% Off Every Challenge for New Year 2027 (code PFD)** from Doji Perps — published 2026-12-31. Offer: 50% off. Offer ends: 2027-01-09 18:00.
 
 **Do these firms have discount codes?**
 
-Yes. Every one of the 24 firms listed here carries a verified discount code that works any time, with no start date and no end date. The biggest is 85% off with code PFD1 at IQ Capital. The code is separate from the New Year's Eve offer itself: the offer belongs to the campaign, the code works whatever the season.
+Yes. Every one of the 28 firms listed here carries a verified discount code that works any time, with no start date and no end date. The biggest is 85% off with code PFD1 at IQ Capital. The code is separate from the New Year's Eve offer itself: the offer belongs to the campaign, the code works whatever the season.
 
 **How much is off?**
 
-The newest deal is 85% off. Standing discount codes among these firms run 85% off, and every deal in the history below states its own figure.
+The newest deal is 50% off. Standing discount codes among these firms run 85% off, and every deal in the history below states its own figure.
 
 ---
 
 ## New Year's Eve Prop Firm Deal History
 
-Total deals tracked: **47**
+Total deals tracked: **52**
 
-### 2026 New Year's Eve Deals (29 deals)
+### 2026 New Year's Eve Deals (34 deals)
 
 | Deal Date | Firm | Title | Discount | Expires | Event | Deal Link |
 |---|---|---|---|---|---|---|
+| 2026-12-31 | Doji Perps | Doji Perps: 50% Off Every Challenge for New Year 2027 (code PFD) | 50% off | 2027-01-09 18:00 | New Year's Eve | [View Deal](https://propfirmdiscount.com/deals/doji-funding/doji-perps-50-off-every-challenge-new-year/) |
+| 2026-12-31 | Funded Elite | Funded Elite: Up to 70% Off Instant for New Year 2027 | 70% off | 2027-01-04 | New Year's Eve | [View Deal](https://propfirmdiscount.com/deals/funded-elite/funded-elite-up-to-70-off-instant-new-year-2027/) |
+| 2026-12-31 | WeMasterTrade | WeMasterTrade: 34% Off All Accounts to Start New Year 2027 | 34% off | 2027-01-01 | New Year's Eve | [View Deal](https://propfirmdiscount.com/deals/wemastertrade/wemastertrade-34-off-all-accounts-new-year/) |
+| 2026-12-31 | Atlas Funded | Atlas Funded: 45% Off Instant Zero Accounts for New Year 2027 | 45% off | 2027-01-03 | New Year's Eve | [View Deal](https://propfirmdiscount.com/deals/atlas-funded/atlas-funded-new-year-2027-45-off-instant-zero/) |
+| 2026-12-31 | Forexive | Forexive: 1-Step Access and 2-Step Entry 22% Off for 2027 | 22% off | Limited time | New Year's Eve | [View Deal](https://propfirmdiscount.com/deals/forexive/forexive-new-year-2027-22-off-challenges/) |
 | 2026-12-30 | IQ Capital | IQ Capital: IQ Capital 85% Off New Year 2027 (code PFD1) | 85% off | 2027-01-01 17:59 | New Year's Eve | [View Deal](https://propfirmdiscount.com/deals/iq-capital/iq-capital-85-off-year-end-flash-sale-new-year-2027/) |
 | 2026-12-30 | Blue Guardian | Blue Guardian: New Year 2027: 40% Off All Accounts (code PFD) | 40% off | Limited time | New Year's Eve | [View Deal](https://propfirmdiscount.com/deals/blue-guardian/blue-guardian-new-year-2027-40-off-all-accounts/) |
 | 2026-12-30 | Crypto Fund Trader | Crypto Fund Trader: 22% Off Evaluation Entry Before New Year 2027 | 22% off | 2026-12-31 18:59 | New Year's Eve | [View Deal](https://propfirmdiscount.com/deals/crypto-fund-trader/crypto-fund-trader-22-off-new-year-2027/) |

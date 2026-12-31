@@ -1,5 +1,105 @@
 [
   {
+    "deal_id": 14503,
+    "prop_firm": "Doji Perps",
+    "prop_firm_slug": "doji-funding",
+    "title": "50% Off Every Challenge for New Year 2027 (code PFD)",
+    "event": "New Year's Eve",
+    "offer_type": "coupon",
+    "scope": [
+      "Every Challenge, New Year 2027"
+    ],
+    "discount_value": "50%",
+    "standing_code": "PFD",
+    "standing_discount": "60%",
+    "date_published": "2026-12-31",
+    "date_exp": "2027-01-09 18:00",
+    "post_url": "https://propfirmdiscount.com/deals/doji-funding/doji-perps-50-off-every-challenge-new-year/",
+    "firm_page_url": "https://propfirmdiscount.com/prop-firm/doji-funding/",
+    "last_verified": "2026-12-31",
+    "activation_link": "https://propfirmdiscount.com/go/dojifunding"
+  },
+  {
+    "deal_id": 14498,
+    "prop_firm": "Funded Elite",
+    "prop_firm_slug": "funded-elite",
+    "title": "Up to 70% Off Instant for New Year 2027",
+    "event": "New Year's Eve",
+    "offer_type": "coupon",
+    "scope": [
+      "Instant Accounts 70% Off, Free Retry 50% Off, Flash Challenge Activation Fee 40% Off"
+    ],
+    "discount_value": "70%",
+    "standing_code": "AFF1864062",
+    "standing_discount": "10%",
+    "date_published": "2026-12-31",
+    "date_exp": "2027-01-04",
+    "post_url": "https://propfirmdiscount.com/deals/funded-elite/funded-elite-up-to-70-off-instant-new-year-2027/",
+    "firm_page_url": "https://propfirmdiscount.com/prop-firm/funded-elite/",
+    "last_verified": "2026-12-31",
+    "activation_link": "https://propfirmdiscount.com/go/fundedelite"
+  },
+  {
+    "deal_id": 14497,
+    "prop_firm": "WeMasterTrade",
+    "prop_firm_slug": "wemastertrade",
+    "title": "34% Off All Accounts to Start New Year 2027",
+    "event": "New Year's Eve",
+    "offer_type": "coupon",
+    "scope": [
+      "All Accounts, New Year 2027"
+    ],
+    "discount_value": "34%",
+    "standing_code": "PFD",
+    "standing_discount": "30%",
+    "date_published": "2026-12-31",
+    "date_exp": "2027-01-01",
+    "post_url": "https://propfirmdiscount.com/deals/wemastertrade/wemastertrade-34-off-all-accounts-new-year/",
+    "firm_page_url": "https://propfirmdiscount.com/prop-firm/wemastertrade/",
+    "last_verified": "2026-12-31",
+    "activation_link": "https://propfirmdiscount.com/go/wemastertrade"
+  },
+  {
+    "deal_id": 14496,
+    "prop_firm": "Atlas Funded",
+    "prop_firm_slug": "atlas-funded",
+    "title": "45% Off Instant Zero Accounts for New Year 2027",
+    "event": "New Year's Eve",
+    "offer_type": "coupon",
+    "scope": [
+      "Instant Zero Accounts, $5K, $10K, $25K, $50K, $100K, $200K, Atlas Access Excluded"
+    ],
+    "discount_value": "45%",
+    "standing_code": "PFD",
+    "standing_discount": "50%",
+    "date_published": "2026-12-31",
+    "date_exp": "2027-01-03",
+    "post_url": "https://propfirmdiscount.com/deals/atlas-funded/atlas-funded-new-year-2027-45-off-instant-zero/",
+    "firm_page_url": "https://propfirmdiscount.com/prop-firm/atlas-funded/",
+    "last_verified": "2026-12-31",
+    "activation_link": "https://propfirmdiscount.com/go/atlasfunded"
+  },
+  {
+    "deal_id": 14491,
+    "prop_firm": "Forexive",
+    "prop_firm_slug": "forexive",
+    "title": "1-Step Access and 2-Step Entry 22% Off for 2027",
+    "event": "New Year's Eve",
+    "offer_type": "coupon",
+    "scope": [
+      "1-Step Access, 2-Step, New Year 2027"
+    ],
+    "discount_value": "22%",
+    "standing_code": "WHCTXQHRIG",
+    "standing_discount": "30%",
+    "date_published": "2026-12-31",
+    "date_exp": "Limited time",
+    "post_url": "https://propfirmdiscount.com/deals/forexive/forexive-new-year-2027-22-off-challenges/",
+    "firm_page_url": "https://propfirmdiscount.com/prop-firm/forexive/",
+    "last_verified": "2026-12-31",
+    "activation_link": "https://propfirmdiscount.com/go/forexive"
+  },
+  {
     "deal_id": 14456,
     "prop_firm": "IQ Capital",
     "prop_firm_slug": "iq-capital",
