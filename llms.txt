@@ -3,7 +3,7 @@
 This dataset tracks every New Year's Eve deal published on PropFirmDiscount.com by a
 prop firm carrying a verified discount code.
 
-Deals tracked: 52 across 28 firms. Newest deal: 2026-12-31.
+Deals tracked: 54 across 28 firms. Newest deal: 2027-01-01.
 Every deal row carries that firm's discount code, which works any time.
 
 Event page: https://propfirmdiscount.com/tag/new-years-eve/
