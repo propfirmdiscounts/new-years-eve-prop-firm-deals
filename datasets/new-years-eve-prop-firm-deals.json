@@ -1,5 +1,105 @@
 [
   {
+    "deal_id": 14523,
+    "prop_firm": "Earn2Trade",
+    "prop_firm_slug": "earn2trade",
+    "title": "Up to 50% Off Futures Accounts to 31 January 2027 (code PFD)",
+    "event": "New Year's Eve",
+    "offer_type": "coupon",
+    "scope": [
+      "Trader Career Path, Gauntlet Mini, Access, New Year 2027, 60 Days"
+    ],
+    "discount_value": "50%",
+    "standing_code": "PFD",
+    "standing_discount": "60%",
+    "date_published": "2027-01-01",
+    "date_exp": "2027-02-01 00:59",
+    "post_url": "https://propfirmdiscount.com/deals/earn2trade/earn2trade-up-to-50-off-new-year-2027/",
+    "firm_page_url": "https://propfirmdiscount.com/prop-firm/earn2trade/",
+    "last_verified": "2027-01-01",
+    "activation_link": "https://propfirmdiscount.com/go/earn2trade"
+  },
+  {
+    "deal_id": 14520,
+    "prop_firm": "Toptier Trader",
+    "prop_firm_slug": "toptier-trader",
+    "title": "27% Off Every Account for New Year 2027",
+    "event": "New Year's Eve",
+    "offer_type": "coupon",
+    "scope": [
+      "Every Toptier Trader Account, New Year 2027"
+    ],
+    "discount_value": "27%",
+    "standing_code": "PFD1",
+    "standing_discount": "25%",
+    "date_published": "2027-01-01",
+    "date_exp": "2027-01-01 23:59",
+    "post_url": "https://propfirmdiscount.com/deals/toptier-trader/toptier-trader-27-off-every-account-new-year-2027/",
+    "firm_page_url": "https://propfirmdiscount.com/prop-firm/toptier-trader/",
+    "last_verified": "2027-01-01",
+    "activation_link": "https://propfirmdiscount.com/go/toptiertrader"
+  },
+  {
+    "deal_id": 14518,
+    "prop_firm": "Doji Perps",
+    "prop_firm_slug": "doji-funding",
+    "title": "50% Off Every Challenge Until 9 January 2027 (code PFD)",
+    "event": "New Year's Eve",
+    "offer_type": "coupon",
+    "scope": [
+      "All Challenges, Configurable Rules, New Year 2027"
+    ],
+    "discount_value": "50%",
+    "standing_code": "PFD",
+    "standing_discount": "50%",
+    "date_published": "2027-01-01",
+    "date_exp": "2027-01-09",
+    "post_url": "https://propfirmdiscount.com/deals/doji-funding/doji-perps-50-off-all-challenges-new-year-2027/",
+    "firm_page_url": "https://propfirmdiscount.com/prop-firm/doji-funding/",
+    "last_verified": "2027-01-01",
+    "activation_link": "https://propfirmdiscount.com/go/dojifunding"
+  },
+  {
+    "deal_id": 14516,
+    "prop_firm": "Top One Futures",
+    "prop_firm_slug": "top-one-futures",
+    "title": "Up to 50% Off Selected Accounts New Year 2027 (code PFD)",
+    "event": "New Year's Eve",
+    "offer_type": "coupon",
+    "scope": [
+      "Ignite, Elite Daily, Instant Funding, Elite Access, New Year 2027"
+    ],
+    "discount_value": "50%",
+    "standing_code": "PFD",
+    "standing_discount": "50%",
+    "date_published": "2027-01-01",
+    "date_exp": "Limited time",
+    "post_url": "https://propfirmdiscount.com/deals/top-one-futures/top-one-futures-up-to-50-off-new-year-2027/",
+    "firm_page_url": "https://propfirmdiscount.com/prop-firm/top-one-futures/",
+    "last_verified": "2027-01-01",
+    "activation_link": "https://propfirmdiscount.com/go/toponefutures"
+  },
+  {
+    "deal_id": 14510,
+    "prop_firm": "Bullwaves Prime",
+    "prop_firm_slug": "bullwaves",
+    "title": "New Year 2027, 50% Off Challenge",
+    "event": "New Year's Eve",
+    "offer_type": "coupon",
+    "scope": [
+      "Challenge Purchase; Unlimited Purchases; Free Account Conditional Upon Payout"
+    ],
+    "discount_value": "50%",
+    "standing_code": "PFD",
+    "standing_discount": "10%",
+    "date_published": "2027-01-01",
+    "date_exp": "2027-01-31 18:59",
+    "post_url": "https://propfirmdiscount.com/deals/bullwaves/bullwaves-prime-new-year-2027-50-off-challenge-free-account/",
+    "firm_page_url": "https://propfirmdiscount.com/prop-firm/bullwaves/",
+    "last_verified": "2027-01-01",
+    "activation_link": "https://propfirmdiscount.com/go/bullwaves"
+  },
+  {
     "deal_id": 14508,
     "prop_firm": "Funding Your Trades",
     "prop_firm_slug": "funding-your-trades",
@@ -18,6 +118,26 @@
     "firm_page_url": "https://propfirmdiscount.com/prop-firm/funding-your-trades/",
     "last_verified": "2027-01-01",
     "activation_link": "https://propfirmdiscount.com/go/fundingyourtrades"
+  },
+  {
+    "deal_id": 14509,
+    "prop_firm": "FundedNext",
+    "prop_firm_slug": "fundednext",
+    "title": "27% Off First Stellar Account",
+    "event": "New Year's Eve",
+    "offer_type": "coupon",
+    "scope": [
+      "Stellar 1-Step, Stellar 2-Step, Stellar Lite, Stellar Instant, New Users, First Purchase"
+    ],
+    "discount_value": "27%",
+    "standing_code": "PFDC",
+    "standing_discount": "27%",
+    "date_published": "2026-12-31",
+    "date_exp": "Limited time",
+    "post_url": "https://propfirmdiscount.com/deals/fundednext/fundednext-new-year-2027-27-off-stellar/",
+    "firm_page_url": "https://propfirmdiscount.com/prop-firm/fundednext/",
+    "last_verified": "2026-12-31",
+    "activation_link": "https://propfirmdiscount.com/go/fundednext"
   },
   {
     "deal_id": 14505,
