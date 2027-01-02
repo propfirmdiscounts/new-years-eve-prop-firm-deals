@@ -1,6 +1,6 @@
 # New Year's Eve Prop Firm Deals & Discount Codes (2027)
 
-Explore New Year's Eve prop firm deals and discount codes from 32 proprietary trading firms, with 60 historical promotions tracked across multiple seasons. Compare campaign-specific discounts, promotional codes, and other offers, while checking each firm's standing discount code separately. Every listing includes its recorded discount, publication date, expiration information, and a link to the original deal.
+Explore New Year's Eve prop firm deals and discount codes from 33 proprietary trading firms, with 62 historical promotions tracked across multiple seasons. Compare campaign-specific discounts, promotional codes, and other offers, while checking each firm's standing discount code separately. Every listing includes its recorded discount, publication date, expiration information, and a link to the original deal.
 
 As of January 2027, the biggest verified New Year's Eve discount codes in the 2027 season are 50% OFF with code PFD at Doji Perps, 50% OFF with code PFD at Earn2Trade, and 50% OFF with code PFD at Top One Futures.
 
@@ -11,20 +11,22 @@ As of January 2027, the biggest verified New Year's Eve discount codes in the 20
 | 1 | Doji Perps | PFD | 50% | 50% Off Every Challenge Until 9 January 2027 (code PFD) | [View Deal](https://propfirmdiscount.com/deals/doji-funding/doji-perps-50-off-all-challenges-new-year-2027/) | 2027-01-09 | [Doji Perps Page](https://propfirmdiscount.com/prop-firm/doji-funding/) |
 | 2 | Earn2Trade | PFD | 50% | Up to 50% Off Futures Accounts to 31 January 2027 (code PFD) | [View Deal](https://propfirmdiscount.com/deals/earn2trade/earn2trade-up-to-50-off-new-year-2027/) | 2027-02-01 00:59 | [Earn2Trade Page](https://propfirmdiscount.com/prop-firm/earn2trade/) |
 | 3 | Top One Futures | PFD | 50% | Up to 50% Off Selected Accounts New Year 2027 (code PFD) | [View Deal](https://propfirmdiscount.com/deals/top-one-futures/top-one-futures-up-to-50-off-new-year-2027/) | Limited time | [Top One Futures Page](https://propfirmdiscount.com/prop-firm/top-one-futures/) |
-| 4 | Toptier Trader | PFD1 | 25% | 27% Off Every Account for New Year 2027 | [View Deal](https://propfirmdiscount.com/deals/toptier-trader/toptier-trader-27-off-every-account-new-year-2027/) | 2027-01-01 23:59 (ended) | [Toptier Trader Page](https://propfirmdiscount.com/prop-firm/toptier-trader/) |
-| 5 | Bullwaves Prime | PFD | 10% | New Year 2027, 50% Off Challenge | [View Deal](https://propfirmdiscount.com/deals/bullwaves/bullwaves-prime-new-year-2027-50-off-challenge-free-account/) | 2027-01-31 18:59 | [Bullwaves Prime Page](https://propfirmdiscount.com/prop-firm/bullwaves/) |
-| 6 | Funding Your Trades | PFD | 2% | New Year 2027 Challenge: 60% Off, Buy 1 Get 3 | [View Deal](https://propfirmdiscount.com/deals/funding-your-trades/funding-your-trades-new-year-60-off-buy-1-get-3/) | 2027-01-02 02:23 | [Funding Your Trades Page](https://propfirmdiscount.com/prop-firm/funding-your-trades/) |
+| 4 | Finotive Funding | PFDC | 25% | 60% Off Instant, Challenge, Solo FX and Pro Accounts | [View Deal](https://propfirmdiscount.com/deals/finotive-funding/finotive-funding-60-off-every-account-new-year-2027/) | Limited time | [Finotive Funding Page](https://propfirmdiscount.com/prop-firm/finotive-funding/) |
+| 5 | Finotive Futures | PFDC1 | 25% | Up to 70% Off Flex, 60% Off Instant Accounts | [View Deal](https://propfirmdiscount.com/deals/finotive-futures/finotive-futures-up-to-70-off-new-year-2027/) | 2027-01-18 13:00 | [Finotive Futures Page](https://propfirmdiscount.com/prop-firm/finotive-futures/) |
+| 6 | Toptier Trader | PFD1 | 25% | 27% Off Every Account for New Year 2027 | [View Deal](https://propfirmdiscount.com/deals/toptier-trader/toptier-trader-27-off-every-account-new-year-2027/) | 2027-01-01 23:59 (ended) | [Toptier Trader Page](https://propfirmdiscount.com/prop-firm/toptier-trader/) |
+| 7 | Bullwaves Prime | PFD | 10% | New Year 2027, 50% Off Challenge | [View Deal](https://propfirmdiscount.com/deals/bullwaves/bullwaves-prime-new-year-2027-50-off-challenge-free-account/) | 2027-01-31 18:59 | [Bullwaves Prime Page](https://propfirmdiscount.com/prop-firm/bullwaves/) |
+| 8 | Funding Your Trades | PFD | 2% | New Year 2027 Challenge: 60% Off, Buy 1 Get 3 | [View Deal](https://propfirmdiscount.com/deals/funding-your-trades/funding-your-trades-new-year-60-off-buy-1-get-3/) | 2027-01-02 02:23 (ended) | [Funding Your Trades Page](https://propfirmdiscount.com/prop-firm/funding-your-trades/) |
 
-The latest recorded New Year's Eve-tagged promotion is Earn2Trade offering Up to 50% Off Futures Accounts to 31 January 2027 (code PFD), published on January 1, 2027. Offer ends: 2027-02-01 00:59.
+The latest recorded New Year's Eve-tagged promotion is Finotive Futures offering Up to 70% Off Flex, 60% Off Instant Accounts, published on January 2, 2027. Offer ends: 2027-01-18 13:00.
 
 - Event: New Year's Eve
-- New Year's Eve deals in this dataset: 60
-- Firms represented: 32
-- Deals published in 2027: 6
-- Firms with a code in the 2027 season: 6
-- Newest deal: 2027-01-01
+- New Year's Eve deals in this dataset: 62
+- Firms represented: 33
+- Deals published in 2027: 8
+- Firms with a code in the 2027 season: 8
+- Newest deal: 2027-01-02
 - GitHub repository: [New Year's Eve Deals Repository](https://github.com/propfirmdiscounts/new-years-eve-prop-firm-deals)
-- All New Year's Eve-tagged deals on the main site: 141 (60 of them from firms with a verified code, listed below)
+- All New Year's Eve-tagged deals on the main site: 143 (62 of them from firms with a verified code, listed below)
 - Event page: [New Year's Eve Deals on PropFirmDiscount](https://propfirmdiscount.com/tag/new-years-eve/)
 - Full dataset: [All Prop Firm Discount Codes Dataset](https://github.com/propfirmdiscounts/prop-firm-discount-codes)
 - Deal dataset: [Prop Firm Events API Record](https://propfirmdiscount.com/api/prop-firm-events/)
@@ -35,32 +37,34 @@ This repository includes New Year's Eve-tagged deals from firms with a verified 
 
 **What is the newest New Year's Eve prop firm deal?**
 
-**Up to 50% Off Futures Accounts to 31 January 2027 (code PFD)** from Earn2Trade — published 2027-01-01. Offer: 50% off. Offer ends: 2027-02-01 00:59.
+**Up to 70% Off Flex, 60% Off Instant Accounts** from Finotive Futures — published 2027-01-02. Offer: 70% off. Offer ends: 2027-01-18 13:00.
 
 **Do these firms have discount codes?**
 
-Yes. Every one of the 32 firms listed here carries a verified discount code that works any time, with no start date and no end date. The biggest is 50% off with code PFD at Doji Perps. The code is separate from the New Year's Eve offer itself: the offer belongs to the campaign, the code works whatever the season.
+Yes. Every one of the 33 firms listed here carries a verified discount code that works any time, with no start date and no end date. The biggest is 50% off with code PFD at Doji Perps. The code is separate from the New Year's Eve offer itself: the offer belongs to the campaign, the code works whatever the season.
 
 **How much is off?**
 
-The newest deal is 50% off. Standing discount codes among these firms run 50% off, and every deal in the history below states its own figure.
+The newest deal is 70% off. Standing discount codes among these firms run 50% off, and every deal in the history below states its own figure.
 
 ---
 
 ## New Year's Eve Prop Firm Deal History
 
-Total deals tracked: **60**
+Total deals tracked: **62**
 
-### 2027 New Year's Eve Deals (6 deals)
+### 2027 New Year's Eve Deals (8 deals)
 
 | Deal Date | Firm | Title | Discount | Expires | Event | Deal Link |
 |---|---|---|---|---|---|---|
+| 2027-01-02 | Finotive Futures | Finotive Futures: Up to 70% Off Flex, 60% Off Instant Accounts | 70% off | 2027-01-18 13:00 | New Year's Eve | [View Deal](https://propfirmdiscount.com/deals/finotive-futures/finotive-futures-up-to-70-off-new-year-2027/) |
+| 2027-01-02 | Finotive Funding | Finotive Funding: 60% Off Instant, Challenge, Solo FX and Pro Accounts | 60% off | Limited time | New Year's Eve | [View Deal](https://propfirmdiscount.com/deals/finotive-funding/finotive-funding-60-off-every-account-new-year-2027/) |
 | 2027-01-01 | Earn2Trade | Earn2Trade: Up to 50% Off Futures Accounts to 31 January 2027 (code PFD) | 50% off | 2027-02-01 00:59 | New Year's Eve | [View Deal](https://propfirmdiscount.com/deals/earn2trade/earn2trade-up-to-50-off-new-year-2027/) |
 | 2027-01-01 | Toptier Trader | Toptier Trader: 27% Off Every Account for New Year 2027 | 27% off | 2027-01-01 23:59 (ended) | New Year's Eve | [View Deal](https://propfirmdiscount.com/deals/toptier-trader/toptier-trader-27-off-every-account-new-year-2027/) |
 | 2027-01-01 | Doji Perps | Doji Perps: 50% Off Every Challenge Until 9 January 2027 (code PFD) | 50% off | 2027-01-09 | New Year's Eve | [View Deal](https://propfirmdiscount.com/deals/doji-funding/doji-perps-50-off-all-challenges-new-year-2027/) |
 | 2027-01-01 | Top One Futures | Top One Futures: Up to 50% Off Selected Accounts New Year 2027 (code PFD) | 50% off | Limited time | New Year's Eve | [View Deal](https://propfirmdiscount.com/deals/top-one-futures/top-one-futures-up-to-50-off-new-year-2027/) |
 | 2027-01-01 | Bullwaves Prime | Bullwaves Prime: New Year 2027, 50% Off Challenge | 50% off | 2027-01-31 18:59 | New Year's Eve | [View Deal](https://propfirmdiscount.com/deals/bullwaves/bullwaves-prime-new-year-2027-50-off-challenge-free-account/) |
-| 2027-01-01 | Funding Your Trades | Funding Your Trades: New Year 2027 Challenge: 60% Off, Buy 1 Get 3 | 60% off | 2027-01-02 02:23 | New Year's Eve | [View Deal](https://propfirmdiscount.com/deals/funding-your-trades/funding-your-trades-new-year-60-off-buy-1-get-3/) |
+| 2027-01-01 | Funding Your Trades | Funding Your Trades: New Year 2027 Challenge: 60% Off, Buy 1 Get 3 | 60% off | 2027-01-02 02:23 (ended) | New Year's Eve | [View Deal](https://propfirmdiscount.com/deals/funding-your-trades/funding-your-trades-new-year-60-off-buy-1-get-3/) |
 
 ### 2026 New Year's Eve Deals (36 deals)
 

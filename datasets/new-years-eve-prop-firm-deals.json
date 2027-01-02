@@ -1,5 +1,45 @@
 [
   {
+    "deal_id": 14545,
+    "prop_firm": "Finotive Futures",
+    "prop_firm_slug": "finotive-futures",
+    "title": "Up to 70% Off Flex, 60% Off Instant Accounts",
+    "event": "New Year's Eve",
+    "offer_type": "coupon",
+    "scope": [
+      "Flex, Instant, One Step; 50K Buy One, Get One Headline At $72"
+    ],
+    "discount_value": "70%",
+    "standing_code": "PFDC1",
+    "standing_discount": "25%",
+    "date_published": "2027-01-02",
+    "date_exp": "2027-01-18 13:00",
+    "post_url": "https://propfirmdiscount.com/deals/finotive-futures/finotive-futures-up-to-70-off-new-year-2027/",
+    "firm_page_url": "https://propfirmdiscount.com/prop-firm/finotive-futures/",
+    "last_verified": "2027-01-02",
+    "activation_link": "https://propfirmdiscount.com/go/finotivefutures"
+  },
+  {
+    "deal_id": 14532,
+    "prop_firm": "Finotive Funding",
+    "prop_firm_slug": "finotive-funding",
+    "title": "60% Off Instant, Challenge, Solo FX and Pro Accounts",
+    "event": "New Year's Eve",
+    "offer_type": "coupon",
+    "scope": [
+      "Instant, Challenges, Solo Fx, Pro, All Accounts"
+    ],
+    "discount_value": "60%",
+    "standing_code": "PFDC",
+    "standing_discount": "25%",
+    "date_published": "2027-01-02",
+    "date_exp": "Limited time",
+    "post_url": "https://propfirmdiscount.com/deals/finotive-funding/finotive-funding-60-off-every-account-new-year-2027/",
+    "firm_page_url": "https://propfirmdiscount.com/prop-firm/finotive-funding/",
+    "last_verified": "2027-01-02",
+    "activation_link": "https://propfirmdiscount.com/go/finotivefunding"
+  },
+  {
     "deal_id": 14523,
     "prop_firm": "Earn2Trade",
     "prop_firm_slug": "earn2trade",
@@ -113,7 +153,7 @@
     "standing_code": "PFD",
     "standing_discount": "2%",
     "date_published": "2027-01-01",
-    "date_exp": "2027-01-02 02:23",
+    "date_exp": "2027-01-02 02:23 (ended)",
     "post_url": "https://propfirmdiscount.com/deals/funding-your-trades/funding-your-trades-new-year-60-off-buy-1-get-3/",
     "firm_page_url": "https://propfirmdiscount.com/prop-firm/funding-your-trades/",
     "last_verified": "2027-01-01",
@@ -250,8 +290,8 @@
       "1-Step Access, 2-Step, New Year 2027"
     ],
     "discount_value": "22%",
-    "standing_code": "WHCTXQHRIG",
-    "standing_discount": "30%",
+    "standing_code": "PFD",
+    "standing_discount": "10%",
     "date_published": "2026-12-31",
     "date_exp": "Limited time",
     "post_url": "https://propfirmdiscount.com/deals/forexive/forexive-new-year-2027-22-off-challenges/",
@@ -871,7 +911,7 @@
     ],
     "discount_value": "40%",
     "standing_code": "PFDC",
-    "standing_discount": "65%",
+    "standing_discount": "25%",
     "date_published": "2025-12-31",
     "date_exp": "Ended",
     "post_url": "https://propfirmdiscount.com/deals/finotive-funding/finotive-funding-new-year-offer-40-off/",
@@ -1011,7 +1051,7 @@
     ],
     "discount_value": "35%",
     "standing_code": "PFDC",
-    "standing_discount": "65%",
+    "standing_discount": "25%",
     "date_published": "2025-12-29",
     "date_exp": "Ended",
     "post_url": "https://propfirmdiscount.com/deals/finotive-funding/finotive-funding-end-year-sale-35-off-challenges/",
